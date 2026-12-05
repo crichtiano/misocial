@@ -9,11 +9,22 @@ html(lang="en")
         include components/mixins
         header 
             +menu(mainMenu)
-
+            .headtext 
+                p.tecstp SOCIAL MARKETING & ANALYTIC
+                h1 Pricing Table
+                p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
         main 
-            +card(cardInfo.satelite)
-            +card(cardInfo.mars)
-            +card(cardInfo.roket)
+            .maintext 
+                p MIsocial
+                h1 Select a Plan
+                p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+            .con 
+                +card(cardInfo.satelite)
+                +card(cardInfo.mars)
+                +card(cardInfo.roket)
+            .control 
+                p SOCAL MARKETING & ANALYTICS
+                h1 Take control of your data  
         footer 
             +menu(mainMenu, "dark")
         script(type="module" src="/main.js")

@@ -1,5 +1,10 @@
 @import components/mixins
-
+body
+    margin: 0
+a
+    text-decoration: none
+ul
+    list-style: none
 .light
     .btn
         +btn($fixed: false)
@@ -7,3 +12,68 @@
 .dark
     .btn
         +btn($fixed: false, $empty:true)
+
+header
+    +gradient("../images/backfon.jpeg")
+.nav
+    display: flex
+    gap: 20px
+    ul
+        display: flex
+        gap: 20px
+    align-items: center    
+
+.card
+    a
+        +btn()
+    max-width: 100%    
+    width: 300px
+    height: 450px
+    border-radius: 30px
+    background-color: #ffffff
+    border: 1px solid #d7dbe8
+    transition: .5s 
+    &:hover
+        filter: drop-shadow(0 0 46px rgba(204,204,223,0.71))
+        background-color: #ffffff
+
+.con
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+
+.cardin
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
+
+.navigation
+    a
+        font-size: 16px
+        line-height: 19px
+        color: #ffffff
+        font-weight: 400
+        font-family: "Maven Pro"
+    display: flex
+    justify-content: space-between
+    align-items: center
+    
+.textp
+    font-size: 14px
+    letter-spacing: 1px
+    line-height: 32px
+    text-transform: uppercase
+    color: #ffffff
+    font-weight: 400
+
+.headtext
+    color: #ffffff
+    
+.headtext,.maintext,.control 
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
+
+.control
+    +gradient("../images/backfon2.jpg")    
