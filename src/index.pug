@@ -7,24 +7,38 @@ html(lang="en")
         title Document
     body 
         include components/mixins
-        header 
-            +menu(mainMenu)
-            .headtext 
-                p.tecstp SOCIAL MARKETING & ANALYTIC
-                h1 Pricing Table
-                p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+        header
+            .wrapper  
+                +menu(mainMenu)
+                .headtext 
+                    .cont 
+                        p.tecstp SOCIAL MARKETING & ANALYTIC
+                        h1 Pricing Table
+                        p.textp  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+                    .arowcon 
+                        a.arow(href="#") 
+                            img.arowim(src="/assets/images/arow.svg", alt="arow")
         main 
-            .maintext 
-                p MIsocial
-                h1 Select a Plan
-                p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
-            .con 
-                +card(cardInfo.satelite)
-                +card(cardInfo.mars)
-                +card(cardInfo.roket)
-            .control 
-                p SOCAL MARKETING & ANALYTICS
-                h1 Take control of your data  
+            .wrapper 
+                .maintext 
+                    p MIsocial
+                    h2 Select a Plan
+                    p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+                .con 
+                    +card(cardInfo.satelite)
+                    +card(cardInfo.mars)
+                    +card(cardInfo.roket)
+                .control 
+                    p.pcol  SOCAL MARKETING & ANALYTICS
+                    h2.h2col  Take control of your data
+                    .btncon 
+                        .btnmain
+                            p(class=colorTheme).cta_empty
+                                a(href="#").btn get started 
+                        .btnm        
+                            p(class=colorTheme).cta_empty
+                                a(href="#").btn get started       
         footer 
-            +menu(mainMenu, "dark")
+            .wrapper 
+                +menu(mainMenu, "dark")
         script(type="module" src="/main.js")

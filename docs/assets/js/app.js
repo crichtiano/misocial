@@ -1,1 +1,1 @@
-
+const e=document.querySelector(".dark-bgc"),n=document.querySelector(".burger"),c=document.querySelector(".menu"),l=document.querySelector(".cancel");function t(){c.style.left="-100%",e.style.display="none"}n.addEventListener("click",function(){c.style.left="0",e.style.display="block"});l.addEventListener("click",t);e.addEventListener("click",t);

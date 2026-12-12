@@ -1,20 +1,45 @@
 @import components/mixins
-body
+body,h1,p,ul,li,h2
     margin: 0
+    font-family: "Maven Pro"
 a
     text-decoration: none
+   
 ul
     list-style: none
 .light
     .btn
         +btn($fixed: false)
-
+    a
+        color: #ffffff    
+.wrapper
+    width: 90%
+    max-width: 1720rem
+    padding: 0 15px
+    margin: 0rem auto
 .dark
     .btn
-        +btn($fixed: false, $empty:true)
+        +btn($fixed: false, $empty:true)  
 
 header
     +gradient("../images/backfon.jpeg")
+    height: 50vh
+
+.menu 
+    position: fixed
+    left: -100%
+    top: 0
+    gap: 20px
+    height: 100vh
+    width: 70vw
+    z-index: 3
+    display: flex
+    flex-direction: column
+    align-items: top
+    padding: 50px 15px
+    background-color: #000000ea
+    transition: 1s
+
 .nav
     display: flex
     gap: 20px
@@ -22,13 +47,22 @@ header
         display: flex
         gap: 20px
     align-items: center    
-
+h1
+    padding: 20px 0 10px
+h2
+    padding: 15px 0 10px  
+    font-size: 60px
+.h2col,.pcol
+    color: #fff
+.headtext
+    display: flex
+    align-items: center
+    justify-content: center
 .card
+    padding: 30px
+    margin: 0
     a
         +btn()
-    max-width: 100%    
-    width: 300px
-    height: 450px
     border-radius: 30px
     background-color: #ffffff
     border: 1px solid #d7dbe8
@@ -39,7 +73,10 @@ header
 
 .con
     display: grid
-    grid-template-columns: repeat(3, 1fr)
+    grid-template-columns: repeat(1, 1fr)
+    gap: 50px
+    align-items: center
+    justify-content: center
 
 .cardin
     display: flex
@@ -51,7 +88,6 @@ header
     a
         font-size: 16px
         line-height: 19px
-        color: #ffffff
         font-weight: 400
         font-family: "Maven Pro"
     display: flex
@@ -65,15 +101,125 @@ header
     text-transform: uppercase
     color: #ffffff
     font-weight: 400
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
 
 .headtext
     color: #ffffff
-    
-.headtext,.maintext,.control 
+
+.cont,.maintext,.control 
     display: flex
     flex-direction: column
     justify-content: center
     align-items: center
 
 .control
-    +gradient("../images/backfon2.jpg")    
+    +gradient("../images/backfon2.jpg") 
+    height: 50vh
+
+.description
+    color: #9fa4af
+    font-size: 16px
+    line-height: 28px
+    color: #9fa4af
+    font-weight: 400
+    padding: 25px 0
+.personal
+    padding: 25px 0 15px 
+.btnmain
+    +btn($fixed: true)
+    box-shadow: none
+    &:hover
+        color: #ffffff
+.btnm
+    +btn($fixed: true)
+    box-shadow: none
+    &:hover
+        color: #ffffff
+.btncon 
+    display: flex
+    justify-content: space-between
+    gap: 5px
+.arow
+    position: absolute
+    left: 49%
+    top: 40%
+    height: 45px
+    width: 45px
+    border-radius: 32px
+    transition: .5s
+    &:hover
+        filter: drop-shadow(0 0 10.5px rgba(204,204,223,0.5))
+    background-color: #ffffff
+
+.arowim
+    position: absolute
+    left: 50%
+    top: 50%
+    transform: translate(-50%, -50%)
+.dark-bgc 
+    display: none
+    position: fixed
+    top: 0
+    left: 0
+    width: 100%
+    height: 100%
+    background-color: rgba(15, 9, 9, 0.42)
+    backdrop-filter: blur(4px)
+    z-index: 1
+.cancel 
+    position: absolute
+    left: 90%
+    top: 0%
+    z-index: 3
+    font-size: 60px
+    color: #fff
+
+.burger span 
+    display: block
+    height: 7px
+    background-color: #000000
+    margin: 3px 0
+    border-radius: 5px
+
+.br1 
+    width: 40px
+
+.br2 
+    width: 30px
+
+.br3 
+    width: 20px
++media(768)
+    .burger,.cancel
+        display: none
+    .menu 
+        position: absolute
+        left: 60%
+        top: -58%
+        background-color: #ffffff00
+        display: flex
+        flex-direction: row
+        font-size: 20rem
+        align-items: center
+        width: 500px
++media(824)
+    .con
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+    .menu 
+        position: absolute
+        left: 35%
+        top: -58%
++media(1400)
+    .menu 
+        position: absolute
+        left: 60%
+        top: -58%
++media(1600)
+    .menu 
+        position: absolute
+        left: 65%
+        top: -58%

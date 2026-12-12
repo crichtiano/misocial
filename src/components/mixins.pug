@@ -12,13 +12,20 @@ mixin menu(mainMenu, colorTheme='light')
         .logo 
             a(href="index.htnl")
                 img(src="assets/images/misocial.svg", alt="")
-        nav.flex.nav 
-            ul(class=colorTheme).menu
-                for item in mainMenu 
-                    li 
-                        a(href=item[1]) #{item[0]}
-            p(class=colorTheme).cta_empty
-                a(href="#").btn get started
+        nav.flex.nav
+            .dark-bgc 
+            .burger 
+                span.br1
+                span.br2
+                span.br3
+            .menuburg  
+                ul(class=colorTheme).menu
+                    for item in mainMenu 
+                        li 
+                            a(href=item[1]) #{item[0]}
+                    li.cancel x 
+        p(class=colorTheme).cta_empty
+            a(href="#").btn get started
 
 -
     let cardInfo = {
