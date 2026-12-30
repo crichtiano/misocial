@@ -20,25 +20,32 @@ html(lang="en")
                             img.arowim(src="/assets/images/arow.svg", alt="arow")
         main 
             .wrapper 
-                .maintext 
-                    p MIsocial
-                    h2 Select a Plan
-                    p Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
-                .con 
-                    +card(cardInfo.satelite)
-                    +card(cardInfo.mars)
-                    +card(cardInfo.roket)
-                .control 
-                    p.pcol  SOCAL MARKETING & ANALYTICS
-                    h2.h2col  Take control of your data
-                    .btncon 
-                        .btnmain
-                            p(class=colorTheme).cta_empty
-                                a(href="#").btn get started 
-                        .btnm        
-                            p(class=colorTheme).cta_empty
-                                a(href="#").btn get started       
+                .maincard 
+                    .maintext 
+                        p.pmiso MIsocial
+                        h2 Select a Plan
+                        p.pmain  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.
+                    .con 
+                        +card(cardInfo.satelite)
+                        +card(cardInfo.mars)
+                        +card(cardInfo.roket)
+            .control 
+                p.pcol  SOCAL MARKETING & ANALYTICS
+                h2.h2col  Take control of your data
+                .btncon 
+                    .btnmain
+                        p(class=colorTheme).cta_empty
+                            a(href="#").btn get started 
+                    .btnm        
+                        p(class=colorTheme).cta_empty
+                            a(href="#").btn get started       
         footer 
-            .wrapper 
-                +menu(mainMenu, "dark")
+            .wrapper
+                .confoot 
+                    a.logofoot(href="#") 
+                        img(src="/assets/images/misocialblask.svg", alt="logofooter")
+                    .btncont
+                        p(class=colorTheme).cta_empty
+                            a(href="#").btn get started
+                
         script(type="module" src="/main.js")
